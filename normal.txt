@@ -1,0 +1,3 @@
+Step 14	git tag	Lists all tags.
+ 	git tag <tag-name>	Creates a lightweight tag.
+Step 15	git tag -a <tag-name> -m "message"	Creates an annotated tag.
